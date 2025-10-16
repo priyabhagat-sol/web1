@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>TastyBites Restaurant</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header>
+    <nav class="navbar">
+      <h1 class="logo">Tasty<span>Bites</span></h1>
+      <ul class="nav-links">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#menu">Menu</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+      <button class="help-btn" onclick="callForHelp()">Call for Help</button>
+    </nav>
+  </header>
+  <section id="home" class="hero">
+    <div class="hero-text">
+      <h2>Welcome to <span>TastyBites</span></h2>
+      <p>Delicious food, made with love ❤️</p>
+      <button onclick="scrollToSection('menu')">Explore Menu</button>
+    </div>
+  </section>
+  <section id="menu" class="menu">
+    <h2>Our Popular Dishes 🍝</h2>
+    <div class="menu-items">
+      <div class="card">
+        <img src="https://images.unsplash.com/photo-1600891964599-f61ba0e24092" alt="Pizza">
+        <h3>Cheese Burst Pizza</h3>
+        <p>Loaded with mozzarella & crispy crust.</p>
+        <span>₹249</span>
+      </div>
+
+      <div class="card">
+        <img src="https://images.unsplash.com/photo-1551218808-94e220e084d2" alt="Burger">
+        <h3>Classic Burger</h3>
+        <p>Juicy patty with melted cheese.</p>
+        <span>₹199</span>
+      </div>
+
+      <div class="card">
+        <img src="https://images.unsplash.com/photo-1546069901-ba9599a7e63c" alt="Pasta">
+        <h3>White Sauce Pasta</h3>
+        <p>Creamy pasta topped with herbs.</p>
+        <span>₹229</span>
+      </div>
+    </div>
+  </section>
+  <section id="about" class="about">
+    <h2>About Us 👨‍🍳</h2>
+    <p>
+      TastyBites is a modern restaurant offering delicious, freshly made dishes using the finest ingredients.
+      We aim to bring joy and flavor to your dining experience every time you visit us.
+    </p>
+  </section>
+
+  <section id="contact" class="contact">
+    <h2>Contact Us 📞</h2>
+    <form id="contactForm">
+      <input type="text" placeholder="Your Name" required>
+      <input type="email" placeholder="Your Email" required>
+      <textarea placeholder="Your Message" required></textarea>
+      <button type="submit">Send Message</button>
+    </form>
+  </section>
+  <footer>
+    <p>© 2025 TastyBites | Designed by Priya Bhagat 🍴</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
